@@ -1,0 +1,24 @@
+name: ble_access_sdk
+description: Flutter SDK for mobile BLE access via Wiegand gateway (APPROC Solutions CardProxy).
+version: 1.0.0
+publish_to: 'none'
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_reactive_ble: ^5.4.0
+  permission_handler: ^11.4.0
+  shared_preferences: ^2.5.3
+  crypto: ^3.0.6
+  encrypt: ^5.0.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
